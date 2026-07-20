@@ -1,0 +1,12 @@
+{
+  "model": "dreame.vacuum.p2140p",
+  "transport": "miio",
+  "adapter": "dreame-p2140p-miot",
+  "supportedCapabilities": [
+    "status",
+    "start",
+    "pause",
+    "dock",
+    "locate"
+  ]
+}

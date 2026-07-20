@@ -1,0 +1,51 @@
+# Python
+python/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# .NET
+**/bin/
+**/obj/
+TestResults/
+*.user
+*.suo
+
+# Local device configuration and secrets
+config/local.settings.json
+config/vacuum-profile.json
+config/*.local.json
+config/tunnel/
+*.token
+*.secret
+.env
+.env.*
+!.env.example
+secrets.json
+**/UserSecrets/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+work/
+outputs/
+tools/tunnel-client/
+
+# Certificates and tunnels
+*.pfx
+*.p12
+*.pem
+*.key
+.ngrok2/
+ngrok.yml
+.cloudflared/
+*.tunnel.json
+
+# IDE and OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
