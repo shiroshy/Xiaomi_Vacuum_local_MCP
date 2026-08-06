@@ -1,0 +1,15 @@
+# Pure-Python runtime dependencies used by python-miio's imported modules.
+# cryptography is intentionally supplied by Termux package python-cryptography.
+PyYAML==6.0.3
+appdirs==1.4.4
+attrs==26.1.0
+click==8.4.2
+construct==2.10.70
+croniter==6.2.4
+defusedxml==0.7.1
+ifaddr==0.2.0
+python-dateutil==2.9.0.post0
+pytz==2026.2
+six==1.17.0
+tqdm==4.69.0
+zeroconf==0.150.0

@@ -1,5 +1,6 @@
 # Python
 python/.venv/
+python/.venv-termux/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -32,6 +33,9 @@ logs/
 work/
 outputs/
 tools/tunnel-client/
+termux/node_modules/
+termux/.npm/
+*.pid
 
 # Certificates and tunnels
 *.pfx
